@@ -1,0 +1,7 @@
+{
+  "name": "IELTS Speaking Master",
+  "description": "A comprehensive IELTS Speaking Part 2 practice application featuring 20 topics, vocabulary matrices, sample answers, timed preparation, note-taking, and audio recording capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
